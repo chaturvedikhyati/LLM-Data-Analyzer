@@ -12,7 +12,7 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("📄 LLM Data Analyzer")
+st.title("LLM Data Analyzer")
 
 
 # -----------------------------
@@ -32,7 +32,7 @@ if "files_processed" not in st.session_state:
 # Clear Chat Button (FIXED)
 # -----------------------------
 if st.button(
-    "🗑️ Clear Chat",
+    "Clear Chat",
     disabled=len(st.session_state.chat_history) == 0
 ):
     st.session_state.chat_history = []
